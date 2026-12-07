@@ -1,0 +1,9 @@
+{
+  "name": "campus-bites",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campus cafeteria ordering kiosk and staff panel",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/server.js" },
+  "engines": { "node": ">=22.13" }
+}
